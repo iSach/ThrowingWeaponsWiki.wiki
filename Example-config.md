@@ -92,4 +92,5 @@ rotation-animation: true
 drops-when-hits-ground: true
 
 # Does the weapon drops when it hits an entity?
-drops-when-hits-entity: true`
+drops-when-hits-entity: true
+`
